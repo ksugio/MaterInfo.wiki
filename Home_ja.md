@@ -1,1 +1,0 @@
-ようこそ MaterInfo wiki へ
