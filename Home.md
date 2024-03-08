@@ -1,6 +1,6 @@
 Welcome to the MaterInfo wiki!
 
-[Japanese version wiki](Home-ja.md)
+[Japanese version wiki](Home_ja.md)
 
 # Table of contents
 - Installation
